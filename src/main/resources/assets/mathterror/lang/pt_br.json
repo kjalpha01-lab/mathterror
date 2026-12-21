@@ -1,0 +1,11 @@
+{
+  "entity.mathterror.wendigo": "Wendigo",
+  "item.mathterror.wendigo_antler": "Chifre de Wendigo",
+  "item.mathterror.wendigo_spawn_egg": "Ovo de Criação do Wendigo",
+  "subtitles.mathterror.wendigo_ambient": "Wendigo geme",
+  "subtitles.mathterror.wendigo_hurt": "Wendigo grita de dor",
+  "subtitles.mathterror.wendigo_death": "Wendigo morre",
+  "subtitles.mathterror.wendigo_attack": "Wendigo ataca",
+  "subtitles.mathterror.wendigo_step": "Passos pesados",
+  "subtitles.mathterror.wendigo_scream": "Wendigo ruge"
+}

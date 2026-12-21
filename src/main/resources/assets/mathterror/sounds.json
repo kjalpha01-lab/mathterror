@@ -1,0 +1,47 @@
+{
+  "wendigo_ambient": {
+    "subtitle": "subtitles.mathterror.wendigo_ambient",
+    "sounds": [
+      "mathterror:wendigo/ambient1",
+      "mathterror:wendigo/ambient2",
+      "mathterror:wendigo/ambient3"
+    ]
+  },
+  "wendigo_hurt": {
+    "subtitle": "subtitles.mathterror.wendigo_hurt",
+    "sounds": [
+      "mathterror:wendigo/hurt1",
+      "mathterror:wendigo/hurt2"
+    ]
+  },
+  "wendigo_death": {
+    "subtitle": "subtitles.mathterror.wendigo_death",
+    "sounds": [
+      "mathterror:wendigo/death"
+    ]
+  },
+  "wendigo_attack": {
+    "subtitle": "subtitles.mathterror.wendigo_attack",
+    "sounds": [
+      "mathterror:wendigo/attack"
+    ]
+  },
+  "wendigo_step": {
+    "subtitle": "subtitles.mathterror.wendigo_step",
+    "sounds": [
+      "mathterror:wendigo/step1",
+      "mathterror:wendigo/step2"
+    ]
+  },
+  "wendigo_scream": {
+    "subtitle": "subtitles.mathterror.wendigo_scream",
+    "sounds": [
+      "mathterror:wendigo/scream"
+    ]
+  },
+  "wendigo_heartbeat": {
+    "sounds": [
+      "mathterror:wendigo/heartbeat"
+    ]
+  }
+}
